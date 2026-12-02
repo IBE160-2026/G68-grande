@@ -57,6 +57,7 @@ Kristine spurte hva som gjenstår for hele prosjektet før levering 15. desember
 ### Resultat
 - Commit `2b1574b` på `main`: i `todo.md` er «Mørk modus» og «Prøve Teal, Rezi og Kickresume selv» krysset av som valgt bort 2026-12-02 (ikke tid før levering). Rad 512 i prompt-loggen.
 - I `issues.md` er to punkter lukket som valgt bort: «Hvis tid: prøve Teal, Rezi og Kickresume selv» (2026-10-27) og «Hvis tid: kriterium 13 med én person til» (2026-11-22). Prøven fra 22. november står.
+- Commit `9462378` (pushet): planen for story 8.2.2 står i punktet i `todo.md`. Den gjøres fredag 4. desember, i nye, tomme mapper utenfor prosjektet, både med `git clone` og ZIP, uten `.env` (testmodus) og med et eget, tomt mellomlager for uv, og bare etter README.
 - Det som gjenstår før levering: story 8.2.2 (andre prøve fra en ny kopi, både `git clone` og ZIP, på egen branch med PR, så epic 8 kan settes til ferdig) og en sluttsjekk av repoet (alt flettet til `main`, grønn CI, ingen hemmeligheter). Story 8.2.2 står alt som åpent punkt.
 
 ### Åpne punkter
