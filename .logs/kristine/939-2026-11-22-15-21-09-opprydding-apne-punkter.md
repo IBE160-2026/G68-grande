@@ -44,3 +44,20 @@ Pushe branchen, lage PR-en og rydde opp etter at Kristine hadde flettet den.
 
 ### Åpne punkter
 Ingen.
+
+## 2026-12-02 kl. 20:22 — Kristine
+
+### Oppgave
+Kristine spurte hva som gjenstår for hele prosjektet før levering 15. desember, og bestemte at de valgfrie «hvis tid»-punktene skal merkes som valgt bort: «kommer ikke til å ha mer tid til å gjøre mer […], fornøyd med det jeg har nå».
+
+### Plan
+- Lese de åpne punktene i `todo.md` og `issues.md` og statusen i sprint-statusen.
+- Merke de valgfrie punktene som valgt bort, med dato og grunn, uten å slette linjene.
+
+### Resultat
+- Commit `2b1574b` på `main`: i `todo.md` er «Mørk modus» og «Prøve Teal, Rezi og Kickresume selv» krysset av som valgt bort 2026-12-02 (ikke tid før levering). Rad 512 i prompt-loggen.
+- I `issues.md` er to punkter lukket som valgt bort: «Hvis tid: prøve Teal, Rezi og Kickresume selv» (2026-10-27) og «Hvis tid: kriterium 13 med én person til» (2026-11-22). Prøven fra 22. november står.
+- Det som gjenstår før levering: story 8.2.2 (andre prøve fra en ny kopi, både `git clone` og ZIP, på egen branch med PR, så epic 8 kan settes til ferdig) og en sluttsjekk av repoet (alt flettet til `main`, grønn CI, ingen hemmeligheter). Story 8.2.2 står alt som åpent punkt.
+
+### Åpne punkter
+Ingen nye. Story 8.2.2 står alt i `issues.md` (linje 198 og 207).
