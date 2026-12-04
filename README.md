@@ -38,6 +38,8 @@ Skjermbildene er tatt med ekte KI (testmodus av) og de fiktive testdataene i cas
 
 Følg stegene i rekkefølge. Du trenger ikke installere Python først: uv henter selv riktig Python (3.14, låst i `backend/.python-version`, minst 3.12) og alle pakkene. Nettsiden starter i testmodus uten noe oppsett og uten API-nøkkel.
 
+**Du kan kopiere alle kommandoene** i stegene under i stedet for å skrive dem selv. På GitHub har hver kommando en kopier-knapp oppe til høyre i den grå boksen. I terminalen limer du inn med `Ctrl+V` eller ved å høyreklikke, og så trykker du Enter. En kommando er ferdig når linja der du kan skrive (på Windows for eksempel `PS C:\…>`) kommer tilbake.
+
 **Forutsetninger:** [uv](https://docs.astral.sh/uv/) versjon 0.12 eller nyere (steg 1 viser hvordan du installerer den) og en nettleser. Git trengs bare hvis du henter koden med Git.
 
 **1. Installer uv** (bare første gang). Har du uv fra før, hopper du over dette steget. Du kan sjekke det med `uv --version`.
@@ -57,11 +59,11 @@ Følg stegene i rekkefølge. Du trenger ikke installere Python først: uv henter
      curl -LsSf https://astral.sh/uv/install.sh | sh
      ```
 
-3. Lukk terminalen etterpå, så kommandoen `uv` blir funnet i den nye terminalen i steg 2.
+3. uv er installert når det står `everything's installed!`. Lukk terminalen etterpå, så kommandoen `uv` blir funnet i den nye terminalen i steg 2.
 
 **2. Hent koden** (bare første gang). Velg én av måtene:
 
-- **Med Git:** åpne en terminal i mappen der du vil ha prosjektet, og skriv dette. Det laster ned hele repoet til en ny mappe `G68-grande` og går inn i den:
+- **Med Git:** gå til mappen der du vil ha prosjektet i Filutforsker, høyreklikk på et tomt sted og velg «Åpne i Terminal» (ser du det ikke, velger du først «Vis flere alternativer»). På Mac høyreklikker du på mappen og velger «Tjenester» og så «Ny Terminal ved mappe». Skriv så dette. Det laster ned hele repoet til en ny mappe `G68-grande` og går inn i den:
 
   ```bash
   git clone https://github.com/IBE160-2026/G68-grande.git
@@ -99,14 +101,20 @@ Er port 5000 opptatt (ofte på Mac), starter du med `uv run flask --app soknad r
 2. Logg inn med testbrukeren: e-post `test@example.com` og passord `testpassord1`. Du trenger ikke registrere deg.
 3. På startsiden (siden du kommer til etter innloggingen) er bryteren «Testmodus» oppe til høyre på, og under den står «Mangler API-nøkkel, se README».
 4. Trykk «Begynn å lage søknad» og velg kortet «Full generering».
-5. Åpne mappen `backend/testdata/case-1-utvikler/`. Kopier hele `cv.txt` inn i feltet «CV» og hele `annonse.txt` inn i feltet «Stillingsannonse», og trykk «Sjekk CV-en min».
+5. Trykk «Lim inn tekst» i feltet «CV». Åpne mappen `backend/testdata/case-1-utvikler/` i Filutforsker og dobbeltklikk på `cv.txt`, så åpnes den i Notisblokk. Trykk `Ctrl+A` og `Ctrl+C`, gå tilbake til nettsiden og trykk `Ctrl+V` i feltet. På Mac åpnes den i TextEdit, og du bruker `Cmd` i stedet for `Ctrl`. Gjør det samme med `annonse.txt` i feltet «Stillingsannonse», og trykk «Sjekk CV-en min».
 6. Resultatsiden skal vise **10 av 20 = 50 %**.
-7. Trykk «Lag søknadsbrevet mitt», last ned brevet som Word og som PDF, og åpne begge filene.
+7. Trykk «Lag søknadsbrevet mitt», last ned brevet som Word og som PDF, og åpne begge filene. Filene havner i Nedlastinger og heter for eksempel `Soknad_Testvik-Utvikling-AS_2026-12-04.docx` og `Soknad_Testvik-Utvikling-AS_2026-12-04.pdf`.
 8. Trykk «Logg ut».
 
 Korrektur, case 2 og feilmeldingene står i [Slik bruker du nettsiden](#slik-bruker-du-nettsiden).
 
 **5. Stopp nettsiden:** gå til terminalen og trykk `Ctrl+C`. Nettsiden stopper, og terminalen viser igjen linja der du kan skrive, på Windows for eksempel `PS C:\…\G68-grande-main\backend>`. Da svarer ikke <http://127.0.0.1:5000> lenger. Vil du starte nettsiden igjen, skriver du `uv run flask --app soknad run` i `backend`. `uv sync` trengs bare første gang.
+
+**Hvis noe går galt:**
+
+- **`uv` blir ikke funnet:** lukk terminalen og åpne en ny etter steg 1.
+- **`cd backend` gir feil:** du står i feil mappe, for eksempel den ytre `G68-grande-main`. Gå inn i mappen der du ser `backend` og `README.md`, og åpne terminalen der.
+- **Nettsiden åpner seg ikke i nettleseren:** sjekk at terminalen fortsatt er åpen og viser `Running on http://127.0.0.1:5000`.
 
 **Testbruker:** logg inn med e-post `test@example.com` og passord `testpassord1`. Du trenger ikke registrere deg. Databasen (`backend/instance/brukere.db`) og testbrukeren lages automatisk første gang nettsiden starter. Vil du begynne på nytt med en tom database, stopper du nettsiden og sletter mappen `backend/instance/`. Innloggingen huskes bare i minnet, så når nettsiden startes på nytt, er alle logget ut og må logge inn igjen. Nettsiden kan kjøres i testmodus uten API-nøkkel.
 
