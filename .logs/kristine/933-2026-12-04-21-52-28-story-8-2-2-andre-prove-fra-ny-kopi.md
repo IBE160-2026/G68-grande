@@ -37,7 +37,7 @@ Kristine ville gjøre det som gjenstår av prosjektet: story 8.2.2, den andre pr
   - Oversikten i `my-project/README.md` manglet fire dokumenter: `tilbakemelding-prd.md`, `technology.md`, `4-konkurrentanalyse/README.md` og `spec-brev-hilsen-og-regler.md`. Alle har nå en rad.
   - **Retro 8 er lukket:** ny seksjon «Lukket 4. desember 2026» i retroen (begge kopiene). Alle fire tiltakene er gjort, og dommen er nå «accepted». Tiltak 53 er satt til done i sprint-status, og `issues.md` er oppdatert (`0e66e35`).
 
-- **README, steg 1:** Kristine leste README og trodde ikke at uv måtte installeres, fordi README bare sa at Python ikke trengs. Steg 1 sier nå hva uv er, og at det er det eneste som må installeres. Det sier også at `uv --version` skrives i terminalen, og hva man ser når uv finnes og når det mangler (`7023de0`).
+- **README, steg 1:** Kristine leste README og trodde ikke at uv måtte installeres, fordi README bare sa at Python ikke trengs. Steg 1 sier nå hva uv er, og at det er det eneste som må installeres. Det sier også at `uv --version` skrives i terminalen, og hva man ser når uv finnes og når det mangler (`7023de0`). Etterpå sto det om uv tre ganger før steg 1, og Kristine skjønte ikke hvor setningen hørte hjemme. Hun valgte å si hver ting ett sted: innledningen er kortere, Python-detaljen står under «Forutsetninger», og steg 1 forklarer uv (`a2d3cd7`).
 
 ### Åpne punkter
 - ~~Flette PR #57 og ordne sprint-status, TO DO og branchen.~~ Gjort.
