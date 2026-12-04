@@ -70,10 +70,14 @@ Følg stegene i rekkefølge. Du trenger ikke installere Python først: uv henter
 
 - **Uten Git (ZIP-fila):**
 
-  1. Åpne <https://github.com/IBE160-2026/G68-grande> i nettleseren, trykk den grønne knappen «Code» og velg «Download ZIP». Fila `G68-grande-main.zip` havner i mappen Nedlastinger. Windows skjuler ofte `.zip` på slutten, så fila kan hete bare `G68-grande-main`. Du kjenner den igjen på glidelåsen på ikonet.
-  2. Høyreklikk på fila og velg «Pakk ut alle…», og så «Pakk ut». Dobbeltklikker du ZIP-fila på Windows, ser du bare hva som er inni, men den er ikke pakket ut. Du kan også dra mappen `G68-grande-main` ut av ZIP-fila og inn i en annen mappe. På Mac pakkes fila ut når du dobbeltklikker på den.
-  3. Gå inn i den utpakkede mappen `G68-grande-main` (uten glidelås) til du ser `backend` og `README.md`. Ligger det en mappe `G68-grande-main` inni en annen med samme navn, går du inn i den innerste.
-  4. Høyreklikk på et tomt sted i mappen og velg «Åpne i Terminal». På Mac høyreklikker du på mappen og velger «Tjenester» og så «Ny Terminal ved mappe».
+  1. Åpne <https://github.com/IBE160-2026/G68-grande> i nettleseren, trykk den grønne knappen «Code» og velg «Download ZIP».
+  2. Åpne Filutforsker og gå til **Nedlastinger**. Der ligger fila `G68-grande-main.zip`. Windows skjuler ofte `.zip` på slutten, så den kan hete bare `G68-grande-main`. Du kjenner den igjen på glidelåsen på ikonet. Ikke flytt den, og ikke dobbeltklikk på den: da ser du bare hva som er inni, men den blir ikke pakket ut.
+  3. Høyreklikk på fila og velg «Pakk ut alle…». Ser du det ikke, velger du først «Vis flere alternativer».
+  4. Et vindu spør hvor filene skal pakkes ut. La det stå som det er, og trykk «Pakk ut».
+  5. Når det er ferdig, åpnes et nytt vindu i Filutforsker med mappen `G68-grande-main` (uten glidelås). Dobbeltklikk på den. Inni ligger enda en mappe `G68-grande-main`. Dobbeltklikk på den også. Nå ser du `backend` og `README.md`.
+  6. Høyreklikk på et tomt sted i mappen og velg «Åpne i Terminal». Ser du det ikke, velger du først «Vis flere alternativer».
+
+  På Mac pakkes fila ut når du dobbeltklikker på den i Nedlastinger. Høyreklikk så på mappen og velg «Tjenester» og så «Ny Terminal ved mappe».
 
 **3. Start nettsiden** i terminalen fra steg 2, i mappen `G68-grande` eller `G68-grande-main`. Skriv én linje om gangen og trykk Enter etter hver:
 

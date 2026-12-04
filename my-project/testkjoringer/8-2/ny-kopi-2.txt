@@ -1,0 +1,71 @@
+Prøven fra en ny kopi, nr. 2 (story 8.2.2), 4. desember 2026
+Del 1: git clone. Gjort av Claude i PowerShell 5.1 på Windows 11, etter README.md slik den er på main (commit d2dfb51).
+Miljøvariabelen ANTHROPIC_API_KEY var ikke satt.
+uv 0.12.15 var installert fra før (Kristines valg 22. november), men fikk et tomt mellomlager og en tom mappe for Python:
+  UV_CACHE_DIR=C:\prove-2\uv-cache, UV_PYTHON_INSTALL_DIR=C:\prove-2\uv-python, UV_PYTHON_PREFERENCE=only-managed
+Da må uv laste ned både Python og alle pakkene på nytt, slik som hos en sensor som begynner fra bunnen.
+
+PowerShell 5.1.26100.9974, uv 0.12.15
+ANTHROPIC_API_KEY satt: False
+Innhold i mellomlageret før: 0 filer
+
+== 20:44:12  git clone (README steg 1, nå steg 2)
+Cloning into 'G68-grande'...
+tid: 3 s
+d2dfb51 Logg: opprydding-apne-punkter
+backend/.env finnes: False
+
+== 20:44:14  cd backend; uv sync (README steg 3)
+(siste linjer)
+ + ruff==0.17.3
+ + sniffio==1.3.1
+ + truststore==0.10.5
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + werkzeug==3.1.9
+tid: 15 s
+Mappen for Python etterpå: cpython-3.14.7-windows-x86_64-none (uv lastet ned Python 3.14.7 selv)
+
+== 20:44:30  uv run flask --app soknad run (i bakgrunnen)
+nettsiden svarer: True (etter ca. 10 s)
+database laget: True
+
+== 20:44:59  Innlogging med testbrukeren og søknad i testmodus, case 1, over HTTP
+$ uv run python ..\my-project\testkjoringer\8-2\http_prove.py http://127.0.0.1:5000 testdata\case-1-utvikler
+GET / -> 200 /logg-inn?ikke_innlogget=1 «Logg inn – Søknadsassistenten»
+POST /logg-inn (testbrukeren) -> 200 / «Startside – Søknadsassistenten»
+  Innlogget (startsiden): ja
+  Testmodus låst på («Mangler API-nøkkel, se README»): ja
+POST / (Begynn å lage søknad) -> 200 /modus «Velg modus – Søknadsassistenten»
+POST /modus (Full generering) -> 200 /innlegging «Legg inn CV og annonse – Søknadsassistenten»
+POST /innlegging (CV og annonse fra case 1) -> 200 /resultat «Resultat – Søknadsassistenten»
+  Nøkkelordtreff på siden: 10 av 20 = 50 %
+  Nøkkelordtreff i fasit.md: 10 av 20 = 50 %
+  Resultatsiden: ja
+  Samme prosent som fasit.md: ja
+POST /resultat (Lag søknadsbrevet mitt) -> 200 /brev «Søknadsbrev – Søknadsassistenten»
+  Brevsiden: ja
+  «Med vennlig hilsen» i brevet: ja
+GET /last-ned/docx -> 200, 36283 byte, application/vnd.openxmlformats-officedocument.wordprocessingml.document, filnavn Soknad_Testvik-Utvikling-AS_2026-12-04.docx, starter med b'PK\x03\x04'
+  Fila begynner med PK: ja
+GET /last-ned/pdf -> 200, 12889 byte, application/pdf, filnavn Soknad_Testvik-Utvikling-AS_2026-12-04.pdf, starter med b'%PDF'
+  Fila begynner med %PDF: ja
+POST /logg-ut -> 200 /logg-inn «Logg inn – Søknadsassistenten»
+
+Bestått.
+feilkode: 0
+
+== 20:45:03  Stopper nettsiden
+
+== uv run pytest -q, uv run ruff check, uv run ruff format --check  (README, «Testdata og tester»)
+pytest feilkode 0, 104 s
+1423 passed in 94.13s (0:01:34)
+All checks passed!
+75 files already formatted
+
+Merknad: PowerShell 5.1 viste git sin vanlige melding «Cloning into 'G68-grande'...» som en rød
+NativeCommandError, fordi skriptet sendte feilutskriften (stderr) videre. Det er ikke en feil i README.
+I en vanlig terminal der man skriver git clone selv, kommer meldingen som vanlig tekst.
+
+Del 2: ZIP-fila. Gjort av Kristine for hånd i Filutforsker, nettleseren og Windows Terminal (PowerShell).
+Ingen terminallogg. Hva som skjedde, står i testplan.md under «Prøven fra en ny kopi».
