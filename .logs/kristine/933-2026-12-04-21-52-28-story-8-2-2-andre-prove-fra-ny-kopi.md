@@ -28,7 +28,9 @@ Kristine ville gjøre det som gjenstår av prosjektet: story 8.2.2, den andre pr
 - `deferred-work.md` (lokal, ikke i Git): de to 8.2.2-punktene har fått `resolved: 2026-12-04`.
 - Prøvemappen `C:\prove-2` slettet Kristine selv. KI-en fikk ikke lov til å slette `C:\prove-3` (verktøyet stopper sletting rett under `C:\`).
 - Løste punkter i `issues.md`: 8.2.2 (linje 198) og retro 8 ZIP/`git clone` (linje 207).
+- **Etter flettingen:** Kristine flettet PR #57 (`a4e7f9d`), og CI på main var grønn. `8-2`, `epic-8` og retro-8-tiltak 52 er satt til done i sprint-status (begge kopiene), og 8.2.2 er krysset av i `todo.md` (`8259c73`). Branchen er slettet lokalt, og Kristine slettet den på GitHub. Alle epicene er nå ferdige.
+- **Spørsmål etterpå:** KI-en forklarte at `git clone` og ZIP er to måter å hente koden på, at nettsiden bare kjører lokalt (Claude Console er for API-nøkkelen og taket på 250 kr, ikke for å legge nettsiden på nett), og at ZIP-veien bare trenger uv. Kristine valgte å legge til en setning i README om Windows 10, der «Åpne i Terminal» ikke finnes: Shift + høyreklikk og «Åpne PowerShell-vindu her» (`7403be8`, rett på main).
 
 ### Åpne punkter
-- Flette PR #57 når CI er grønn. Sett så `8-2` og `epic-8` til done og retro-8-tiltak 52 til done i sprint-status (begge kopiene), kryss av 8.2.2 i `todo.md` og slett branchen.
+- ~~Flette PR #57 og ordne sprint-status, TO DO og branchen.~~ Gjort.
 - Kristine sletter `C:\prove-3` og `G68-grande-main.zip` i Nedlastinger selv.
