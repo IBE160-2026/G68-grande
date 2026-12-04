@@ -65,7 +65,7 @@ Skjermbildene er tatt med ekte KI (testmodus av) og de fiktive testdataene i cas
 
 **2. Hent koden** (bare første gang). Velg én av måtene:
 
-- **Med Git:** gå til mappen der du vil ha prosjektet i Filutforsker, høyreklikk på et tomt sted og velg «Åpne i Terminal» (ser du det ikke, velger du først «Vis flere alternativer»). På Mac høyreklikker du på mappen og velger «Tjenester» og så «Ny Terminal ved mappe». Skriv så dette. Det laster ned hele repoet til en ny mappe `G68-grande` og går inn i den:
+- **Med Git:** gå til mappen der du vil ha prosjektet i Filutforsker, høyreklikk på et tomt sted og velg «Åpne i Terminal» (ser du det ikke, velger du først «Vis flere alternativer»). På Windows 10 holder du Shift inne mens du høyreklikker, og velger «Åpne PowerShell-vindu her». På Mac høyreklikker du på mappen og velger «Tjenester» og så «Ny Terminal ved mappe». Skriv så dette. Det laster ned hele repoet til en ny mappe `G68-grande` og går inn i den:
 
   ```bash
   git clone https://github.com/IBE160-2026/G68-grande.git
@@ -79,7 +79,7 @@ Skjermbildene er tatt med ekte KI (testmodus av) og de fiktive testdataene i cas
   3. Høyreklikk på fila og velg «Pakk ut alle…». Ser du det ikke, velger du først «Vis flere alternativer».
   4. Et vindu spør hvor filene skal pakkes ut. La det stå som det er, og trykk «Pakk ut».
   5. Når det er ferdig, åpnes et nytt vindu i Filutforsker med mappen `G68-grande-main` (uten glidelås). Dobbeltklikk på den. Inni ligger enda en mappe `G68-grande-main`. Dobbeltklikk på den også. Nå ser du `backend` og `README.md`.
-  6. Høyreklikk på et tomt sted i mappen og velg «Åpne i Terminal». Ser du det ikke, velger du først «Vis flere alternativer».
+  6. Høyreklikk på et tomt sted i mappen og velg «Åpne i Terminal». Ser du det ikke, velger du først «Vis flere alternativer». På Windows 10 holder du Shift inne mens du høyreklikker, og velger «Åpne PowerShell-vindu her».
 
   På Mac pakkes fila ut når du dobbeltklikker på den i Nedlastinger. Høyreklikk så på mappen og velg «Tjenester» og så «Ny Terminal ved mappe».
 
