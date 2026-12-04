@@ -38,11 +38,11 @@ Skjermbildene er tatt med ekte KI (testmodus av) og de fiktive testdataene i cas
 
 **Kjenner du Git og terminalen fra før,** holder det å kjøre kommandoene i de grå boksene: installer uv, `git clone`, så `cd G68-grande/backend`, `uv sync` og `uv run flask --app soknad run`, og logg inn med `test@example.com` og `testpassord1` på <http://127.0.0.1:5000>.
 
-**Her er en detaljert gjennomgang steg for steg,** for deg som ikke har gjort dette før. Følg stegene i rekkefølge. Du trenger bare å installere programmet uv (steg 1). Python og alle pakkene henter uv selv (Python 3.14, låst i `backend/.python-version`, minst 3.12). Nettsiden starter i testmodus uten noe oppsett og uten API-nøkkel.
+**Her er en detaljert gjennomgang steg for steg,** for deg som ikke har gjort dette før. Følg stegene i rekkefølge. Nettsiden starter i testmodus uten noe oppsett og uten API-nøkkel.
 
 **Du kan kopiere alle kommandoene** i stegene under i stedet for å skrive dem selv. På GitHub har hver kommando en kopier-knapp oppe til høyre i den grå boksen. I terminalen limer du inn med `Ctrl+V` eller ved å høyreklikke, og så trykker du Enter. En kommando er ferdig når linja der du kan skrive (på Windows for eksempel `PS C:\…>`) kommer tilbake.
 
-**Forutsetninger:** [uv](https://docs.astral.sh/uv/) versjon 0.12 eller nyere (steg 1 viser hvordan du installerer den) og en nettleser. Git trengs bare hvis du henter koden med Git.
+**Forutsetninger:** [uv](https://docs.astral.sh/uv/) versjon 0.12 eller nyere (steg 1 viser hvordan du installerer den) og en nettleser. Python trengs ikke, for uv henter selv riktig Python (3.14, låst i `backend/.python-version`, minst 3.12). Git trengs bare hvis du henter koden med Git.
 
 **1. Installer uv** (bare første gang). uv er et lite gratis program som henter riktig versjon av Python og alle pakkene nettsiden trenger. Det er det eneste du må installere selv.
 
