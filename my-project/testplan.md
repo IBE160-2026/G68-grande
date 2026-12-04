@@ -519,7 +519,7 @@ README er prøvd i en tom mappe uten `.env` og andre lokale filer. Planen sa at 
 - **Testmodus:** bryteren «Testmodus» står på startsiden, som man først ser etter innloggingen. README sier nå det.
 - **Stoppe nettsiden:** nytt steg 5 sier hva som skjer etter `Ctrl+C`: terminalen viser igjen linja der man kan skrive.
 
-I tillegg har README fått steg 4 «Prøv nettsiden» med innloggingen og én søknad med case 1, og avsnittet «Testbruker» står nå før de valgfrie innstillingene.
+I tillegg har README fått steg 4 «Prøv nettsiden» med innloggingen og én søknad med case 1, og avsnittet «Testbruker» står nå før de valgfrie innstillingene. Etter prøven spurte Kristine om README burde være enda mer konkret, og hun valgte å ta med alle forslagene: at alle kommandoene kan kopieres (kopier-knappen på GitHub, `Ctrl+V` eller høyreklikk i terminalen), hvordan man ser at en kommando er ferdig, «Lim inn tekst» og Notisblokk i steg 4, hvor de nedlastede filene havner, hvordan terminalen åpnes før `git clone`, og en liten «Hvis noe går galt» med de tre vanligste feilene.
 
 ## Hele flyten for hånd
 
