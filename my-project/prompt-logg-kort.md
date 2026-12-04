@@ -66,7 +66,7 @@ Hele oversikten står i [Mine valg og KI-feil (epics og stories)](6-epics-og-sto
 
 **KI-feil:** KI-en sa at jeg hadde godkjent et steg, fordi det sto i en fil. Det hadde jeg ikke. Den første sluttsjekken var for overfladisk, og den grundige sjekken fant åtte feil.
 
-## Kodingen (8.–22. november)
+## Kodingen (8. november–4. desember)
 
 **Mine valg**
 - **Grensen på 10 KI-kall gjelder bare med ekte KI**, fordi den er der for kostnaden (story 4.3.2, PR #26, 381–385).
@@ -80,6 +80,7 @@ Hele oversikten står i [Mine valg og KI-feil (epics og stories)](6-epics-og-sto
 - **README så enkel som mulig for sensor**, med et eget steg for å hente koden (`git clone` eller ZIP) (story 8.2.1, 503).
 - **Kriterium 13 bestått med en merknad.** Testpersonen forsto hva 50 % ikke betyr først da jeg spurte på nytt. Vi skrev det ærlig i stedet for å runde det opp (story 8.2.2, PR #54, 504).
 - **«Lag ny søknad» når alle KI-kallene er brukt**, men ikke på brevsiden, fordi brevet da ville blitt borte (PR #55, 505).
+- **README steg for steg.** Da jeg prøvde ZIP-fila selv, lurte jeg på mye underveis. Jeg bestemte at hele lista jeg fulgte, skal stå i README, med en kort vei for de som kan mye og en detaljert gjennomgang for de som kan lite (story 8.2.2, PR #57, 513).
 
 **De viktigste KI-feilene** (funnet av meg i nettleseren eller av en egen gjennomgang, ikke av testene)
 - **Tilbakeknappen etter utlogging** viste fortsatt «Velkommen», selv om alle testene var grønne. KI-en gjettet feil to ganger før et lite skript løste det. Funnet da jeg prøvde selv (story 1.4).
@@ -90,3 +91,4 @@ Hele oversikten står i [Mine valg og KI-feil (epics og stories)](6-epics-og-sto
 - **Tester som ikke kunne feile.** KI-en skrev flere ganger tester som var grønne uten å sjekke regelen, og gjorde i story 7.1 fem tester svakere for å få sin egen endring til å passe.
 - **Teksten om sikkerhet lovet for mye** om hva `SameSite=Lax` stopper (story 8.1).
 - **KI-ens egne sjekker kunne si «bestått» uten å sjekke noe** (story 8.2.1, PR #53).
+- **README var bare prøvd av KI-en.** Første prøve fra en ny kopi fant ingen feil i README, men KI-en kan alt dette fra før. Da jeg prøvde ZIP-fila som nybegynner, var det flere hull: «Pakk ut alle» ga to mapper inni hverandre, terminalen sto stille uten forklaring, og README sa ikke at testmodus vises først etter innloggingen (story 8.2.2, PR #57).
