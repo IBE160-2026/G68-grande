@@ -36,7 +36,9 @@ Skjermbildene er tatt med ekte KI (testmodus av) og de fiktive testdataene i cas
 
 ## Installasjon og oppstart
 
-Følg stegene i rekkefølge. Du trenger ikke installere Python først: uv henter selv riktig Python (3.14, låst i `backend/.python-version`, minst 3.12) og alle pakkene. Nettsiden starter i testmodus uten noe oppsett og uten API-nøkkel.
+**Kjenner du Git og terminalen fra før,** holder det å kjøre kommandoene i de grå boksene: installer uv, `git clone`, så `cd G68-grande/backend`, `uv sync` og `uv run flask --app soknad run`, og logg inn med `test@example.com` og `testpassord1` på <http://127.0.0.1:5000>.
+
+**Her er en detaljert gjennomgang steg for steg,** for deg som ikke har gjort dette før. Følg stegene i rekkefølge. Du trenger ikke installere Python først: uv henter selv riktig Python (3.14, låst i `backend/.python-version`, minst 3.12) og alle pakkene. Nettsiden starter i testmodus uten noe oppsett og uten API-nøkkel.
 
 **Du kan kopiere alle kommandoene** i stegene under i stedet for å skrive dem selv. På GitHub har hver kommando en kopier-knapp oppe til høyre i den grå boksen. I terminalen limer du inn med `Ctrl+V` eller ved å høyreklikke, og så trykker du Enter. En kommando er ferdig når linja der du kan skrive (på Windows for eksempel `PS C:\…>`) kommer tilbake.
 
