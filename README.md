@@ -38,16 +38,19 @@ Skjermbildene er tatt med ekte KI (testmodus av) og de fiktive testdataene i cas
 
 **Kjenner du Git og terminalen fra før,** holder det å kjøre kommandoene i de grå boksene: installer uv, `git clone`, så `cd G68-grande/backend`, `uv sync` og `uv run flask --app soknad run`, og logg inn med `test@example.com` og `testpassord1` på <http://127.0.0.1:5000>.
 
-**Her er en detaljert gjennomgang steg for steg,** for deg som ikke har gjort dette før. Følg stegene i rekkefølge. Du trenger ikke installere Python først: uv henter selv riktig Python (3.14, låst i `backend/.python-version`, minst 3.12) og alle pakkene. Nettsiden starter i testmodus uten noe oppsett og uten API-nøkkel.
+**Her er en detaljert gjennomgang steg for steg,** for deg som ikke har gjort dette før. Følg stegene i rekkefølge. Du trenger bare å installere programmet uv (steg 1). Python og alle pakkene henter uv selv (Python 3.14, låst i `backend/.python-version`, minst 3.12). Nettsiden starter i testmodus uten noe oppsett og uten API-nøkkel.
 
 **Du kan kopiere alle kommandoene** i stegene under i stedet for å skrive dem selv. På GitHub har hver kommando en kopier-knapp oppe til høyre i den grå boksen. I terminalen limer du inn med `Ctrl+V` eller ved å høyreklikke, og så trykker du Enter. En kommando er ferdig når linja der du kan skrive (på Windows for eksempel `PS C:\…>`) kommer tilbake.
 
 **Forutsetninger:** [uv](https://docs.astral.sh/uv/) versjon 0.12 eller nyere (steg 1 viser hvordan du installerer den) og en nettleser. Git trengs bare hvis du henter koden med Git.
 
-**1. Installer uv** (bare første gang). Har du uv fra før, hopper du over dette steget. Du kan sjekke det med `uv --version`.
+**1. Installer uv** (bare første gang). uv er et lite gratis program som henter riktig versjon av Python og alle pakkene nettsiden trenger. Det er det eneste du må installere selv.
 
 1. Åpne en terminal. På Windows trykker du Windows-tasten, skriver «PowerShell» og trykker Enter. På Mac åpner du «Terminal».
-2. Skriv kommandoen og trykk Enter:
+2. Sjekk om du har uv fra før: skriv `uv --version` i terminalen og trykk Enter.
+   - Står det for eksempel `uv 0.12.15`, har du uv fra før. Lukk terminalen og gå til steg 2.
+   - Får du en rød feilmelding om at `uv` ikke blir gjenkjent eller ikke finnes, har du ikke uv. Gå videre til punkt 3.
+3. Skriv kommandoen som installerer uv, og trykk Enter:
 
    - Windows (PowerShell):
 
@@ -61,7 +64,7 @@ Skjermbildene er tatt med ekte KI (testmodus av) og de fiktive testdataene i cas
      curl -LsSf https://astral.sh/uv/install.sh | sh
      ```
 
-3. uv er installert når det står `everything's installed!`. Lukk terminalen etterpå, så kommandoen `uv` blir funnet i den nye terminalen i steg 2.
+4. uv er installert når det står `everything's installed!`. Lukk terminalen etterpå, så kommandoen `uv` blir funnet i den nye terminalen i steg 2.
 
 **2. Hent koden** (bare første gang). Velg én av måtene:
 
