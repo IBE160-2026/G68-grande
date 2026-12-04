@@ -36,36 +36,46 @@ Skjermbildene er tatt med ekte KI (testmodus av) og de fiktive testdataene i cas
 
 ## Installasjon og oppstart
 
-**Forutsetninger:** [uv](https://docs.astral.sh/uv/) versjon 0.12 eller nyere. uv henter selv riktig Python (3.14, låst i `backend/.python-version`, minst 3.12) og alle pakkene. Du trenger ikke installere Python først.
+Følg stegene i rekkefølge. Du trenger ikke installere Python først: uv henter selv riktig Python (3.14, låst i `backend/.python-version`, minst 3.12) og alle pakkene. Nettsiden starter i testmodus uten noe oppsett og uten API-nøkkel.
 
-**1. Hent koden** (bare første gang). Velg én av måtene:
+**Forutsetninger:** [uv](https://docs.astral.sh/uv/) versjon 0.12 eller nyere (steg 1 viser hvordan du installerer den) og en nettleser. Git trengs bare hvis du henter koden med Git.
 
-- **Med Git:** skriv dette i terminalen. Det laster ned hele repoet til en ny mappe `G68-grande` og går inn i den:
+**1. Installer uv** (bare første gang). Har du uv fra før, hopper du over dette steget. Du kan sjekke det med `uv --version`.
+
+1. Åpne en terminal. På Windows trykker du Windows-tasten, skriver «PowerShell» og trykker Enter. På Mac åpner du «Terminal».
+2. Skriv kommandoen og trykk Enter:
+
+   - Windows (PowerShell):
+
+     ```powershell
+     powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+     ```
+
+   - Mac og Linux:
+
+     ```bash
+     curl -LsSf https://astral.sh/uv/install.sh | sh
+     ```
+
+3. Lukk terminalen etterpå, så kommandoen `uv` blir funnet i den nye terminalen i steg 2.
+
+**2. Hent koden** (bare første gang). Velg én av måtene:
+
+- **Med Git:** åpne en terminal i mappen der du vil ha prosjektet, og skriv dette. Det laster ned hele repoet til en ny mappe `G68-grande` og går inn i den:
 
   ```bash
   git clone https://github.com/IBE160-2026/G68-grande.git
   cd G68-grande
   ```
 
-- **Uten Git:** trykk den grønne knappen «Code» på GitHub-siden til repoet og velg «Download ZIP». Pakk ut ZIP-fila, og åpne terminalen i mappen som kommer ut (`G68-grande-main`). På Windows kan du høyreklikke i mappen og velge «Åpne i Terminal».
+- **Uten Git (ZIP-fila):**
 
-**2. Installer uv** (bare første gang):
+  1. Åpne <https://github.com/IBE160-2026/G68-grande> i nettleseren, trykk den grønne knappen «Code» og velg «Download ZIP». Fila `G68-grande-main.zip` havner i mappen Nedlastinger. Windows skjuler ofte `.zip` på slutten, så fila kan hete bare `G68-grande-main`. Du kjenner den igjen på glidelåsen på ikonet.
+  2. Høyreklikk på fila og velg «Pakk ut alle…», og så «Pakk ut». Dobbeltklikker du ZIP-fila på Windows, ser du bare hva som er inni, men den er ikke pakket ut. Du kan også dra mappen `G68-grande-main` ut av ZIP-fila og inn i en annen mappe. På Mac pakkes fila ut når du dobbeltklikker på den.
+  3. Gå inn i den utpakkede mappen `G68-grande-main` (uten glidelås) til du ser `backend` og `README.md`. Ligger det en mappe `G68-grande-main` inni en annen med samme navn, går du inn i den innerste.
+  4. Høyreklikk på et tomt sted i mappen og velg «Åpne i Terminal». På Mac høyreklikker du på mappen og velger «Tjenester» og så «Ny Terminal ved mappe».
 
-- Windows (PowerShell):
-
-  ```powershell
-  powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
-  ```
-
-- Mac og Linux:
-
-  ```bash
-  curl -LsSf https://astral.sh/uv/install.sh | sh
-  ```
-
-Lukk og åpne terminalen igjen etterpå, så kommandoen `uv` blir funnet.
-
-**3. Start nettsiden** fra mappen fra steg 1 (`G68-grande` eller `G68-grande-main`):
+**3. Start nettsiden** i terminalen fra steg 2, i mappen `G68-grande` eller `G68-grande-main`. Skriv én linje om gangen og trykk Enter etter hver:
 
 ```bash
 cd backend
@@ -73,7 +83,28 @@ uv sync
 uv run flask --app soknad run
 ```
 
-Åpne så <http://127.0.0.1:5000> i nettleseren. Stopp nettsiden med `Ctrl+C` i terminalen. Er port 5000 opptatt (ofte på Mac), starter du med `uv run flask --app soknad run --port 5001` og åpner <http://127.0.0.1:5001>.
+Første gang laster `uv sync` ned Python og alle pakkene, og det tar omtrent et halvt minutt. Vent til den er ferdig før du skriver neste linje. Det kan også gå noen sekunder etter `uv run flask --app soknad run` før det kommer tekst i terminalen.
+
+Når terminalen viser `Running on http://127.0.0.1:5000` og `Press CTRL+C to quit`, kjører nettsiden. Terminalen står da stille og må være åpen så lenge du bruker nettsiden. Meldingen `WARNING: This is a development server` er vanlig og betyr bare at nettsiden kjører lokalt. Hver gang du trykker på noe på nettsiden, kommer det en ny linje i terminalen, for eksempel `"GET / HTTP/1.1" 200`.
+
+Er port 5000 opptatt (ofte på Mac), starter du med `uv run flask --app soknad run --port 5001` og bruker <http://127.0.0.1:5001> i stedet.
+
+**4. Prøv nettsiden** i testmodus:
+
+1. Åpne <http://127.0.0.1:5000> i nettleseren.
+2. Logg inn med testbrukeren: e-post `test@example.com` og passord `testpassord1`. Du trenger ikke registrere deg.
+3. På startsiden (siden du kommer til etter innloggingen) er bryteren «Testmodus» oppe til høyre på, og under den står «Mangler API-nøkkel, se README».
+4. Trykk «Begynn å lage søknad» og velg kortet «Full generering».
+5. Åpne mappen `backend/testdata/case-1-utvikler/`. Kopier hele `cv.txt` inn i feltet «CV» og hele `annonse.txt` inn i feltet «Stillingsannonse», og trykk «Sjekk CV-en min».
+6. Resultatsiden skal vise **10 av 20 = 50 %**.
+7. Trykk «Lag søknadsbrevet mitt», last ned brevet som Word og som PDF, og åpne begge filene.
+8. Trykk «Logg ut».
+
+Korrektur, case 2 og feilmeldingene står i [Slik bruker du nettsiden](#slik-bruker-du-nettsiden).
+
+**5. Stopp nettsiden:** gå til terminalen og trykk `Ctrl+C`. Nettsiden stopper, og terminalen viser igjen linja der du kan skrive, på Windows for eksempel `PS C:\…\G68-grande-main\backend>`. Da svarer ikke <http://127.0.0.1:5000> lenger. Vil du starte nettsiden igjen, skriver du `uv run flask --app soknad run` i `backend`. `uv sync` trengs bare første gang.
+
+**Testbruker:** logg inn med e-post `test@example.com` og passord `testpassord1`. Du trenger ikke registrere deg. Databasen (`backend/instance/brukere.db`) og testbrukeren lages automatisk første gang nettsiden starter. Vil du begynne på nytt med en tom database, stopper du nettsiden og sletter mappen `backend/instance/`. Innloggingen huskes bare i minnet, så når nettsiden startes på nytt, er alle logget ut og må logge inn igjen. Nettsiden kan kjøres i testmodus uten API-nøkkel.
 
 **Innstillinger (valgfritt):** nettsiden starter uten noe oppsett. Vil du endre innstillingene, kopierer du `backend/.env.example` til `backend/.env` og fyller inn verdiene der. `.env` havner aldri i Git.
 
@@ -83,9 +114,7 @@ uv run flask --app soknad run
 | `ANTHROPIC_MODEL` | Hvilken Claude-modell som brukes | `claude-opus-5-5` |
 | `SECRET_KEY` | Signerer innloggingen | En tilfeldig nøkkel lages ved hver oppstart |
 
-**Testbruker:** logg inn med e-post `test@example.com` og passord `testpassord1`. Du trenger ikke registrere deg. Databasen (`backend/instance/brukere.db`) og testbrukeren lages automatisk første gang nettsiden starter. Vil du begynne på nytt med en tom database, stopper du nettsiden og sletter mappen `backend/instance/`. Innloggingen huskes bare i minnet, så når nettsiden startes på nytt, er alle logget ut og må logge inn igjen. Nettsiden kan kjøres i testmodus uten API-nøkkel.
-
-**Testmodus og samtykke:** uten API-nøkkel er bryteren «Testmodus» oppe til høyre på startsiden låst på, og under den står «Mangler API-nøkkel, se README». Nettsiden bruker da de ferdige svarene i `backend/testdata/`, og ingenting sendes til ekstern KI. Med API-nøkkel i `backend/.env` er testmodus av når du logger inn, og bryteren kan slås av og på, men bare på startsiden. Når testmodus er av, sendes CV-en og annonsen til Claude, og du må krysse av for «Jeg samtykker til bruk av KI» før «Begynn å lage søknad» virker. Avkrysningen må gjøres hver gang du kommer til startsiden. «i»-knappen ved siden av forklarer hva samtykket betyr. Nede til venstre står «Teksten behandles av ekstern KI» så lenge testmodus er av. Hvert kall til Claude koster litt (se `ANTHROPIC_MODEL` over). Nøkkelen leses bare når nettsiden starter, så du må starte nettsiden på nytt etter at du har endret `.env`. Er nøkkelen ugyldig, gir hvert KI-kall «Noe gikk galt hos KI-tjenesten. Prøv på nytt.». Rett da nøkkelen, eller slå på testmodus.
+**Testmodus og samtykke:** uten API-nøkkel er bryteren «Testmodus» oppe til høyre på startsiden (siden du kommer til etter innloggingen) låst på, og under den står «Mangler API-nøkkel, se README». Nettsiden bruker da de ferdige svarene i `backend/testdata/`, og ingenting sendes til ekstern KI. Med API-nøkkel i `backend/.env` er testmodus av når du logger inn, og bryteren kan slås av og på, men bare på startsiden. Når testmodus er av, sendes CV-en og annonsen til Claude, og du må krysse av for «Jeg samtykker til bruk av KI» før «Begynn å lage søknad» virker. Avkrysningen må gjøres hver gang du kommer til startsiden. «i»-knappen ved siden av forklarer hva samtykket betyr. Nede til venstre står «Teksten behandles av ekstern KI» så lenge testmodus er av. Hvert kall til Claude koster litt (se `ANTHROPIC_MODEL` over). Nøkkelen leses bare når nettsiden starter, så du må starte nettsiden på nytt etter at du har endret `.env`. Er nøkkelen ugyldig, gir hvert KI-kall «Noe gikk galt hos KI-tjenesten. Prøv på nytt.». Rett da nøkkelen, eller slå på testmodus.
 
 ## Slik bruker du nettsiden
 
