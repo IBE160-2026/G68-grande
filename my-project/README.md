@@ -16,6 +16,7 @@ Hvert dokument har sin egen mappe, nummerert i den rekkefølgen dokumentene ble 
 | [`prd.md`](2-prd/prd.md) | PRD: kravene til Søknadsassistenten, med nummererte krav (FR og NFR) som stories og kode viser til |
 | [`addendum.md`](2-prd/addendum.md) | Notater til UX og arkitektur som kom fram under PRD-arbeidet, for eksempel plassering av knapper |
 | [`prd-memlog.md`](2-prd/prd-memlog.md) | Beslutningslogg for PRD-en: hva som ble bestemt og endret, og hvorfor |
+| [`tilbakemelding-prd.md`](2-prd/tilbakemelding-prd.md) | Faglærers tilbakemelding på PRD-en (12. november), med to refleksjonsspørsmål |
 | [`gjennomganger/`](2-prd/gjennomganger/) | Gjennomgangene av PRD-en: kildesjekk mot brief og tilbakemeldinger, kritisk gjennomgang, og gjennomgang av struktur og språk |
 | **`3-ux/`** | |
 | [`DESIGN.md`](3-ux/DESIGN.md) | Hvordan nettsiden ser ut: farger, skrift, former, knapper og bevegelse |
@@ -25,6 +26,7 @@ Hvert dokument har sin egen mappe, nummerert i den rekkefølgen dokumentene ble 
 | [`gjennomganger/`](3-ux/gjennomganger/) | Den kritiske gjennomgangen av UX: sjekkliste, tilgjengelighet og sensor-blikk, en samlet rapport (`validation-report.html`) og språkvasken (`review-struktur-og-sprak.md`) |
 | [`mine-valg-og-ki-feil.md`](3-ux/mine-valg-og-ki-feil.md) | Kort oversikt over hva jeg bestemte selv i UX, og hvilke KI-feil jeg fant |
 | **`4-konkurrentanalyse/`** | |
+| [`README.md`](4-konkurrentanalyse/README.md) | Hvorfor konkurrentanalysen ble gjort, hvordan, og hva som ligger i mappen |
 | [`konkurrentanalyse.md`](4-konkurrentanalyse/konkurrentanalyse.md) | Konkurrentanalyse av Jobscan, Rezi, Teal og Kickresume, gjort etter UX (se README i mappen) |
 | [`konkurrentanalyse-memlog.md`](4-konkurrentanalyse/konkurrentanalyse-memlog.md) | Beslutningslogg for konkurrentanalysen: plan, kilder og påstander |
 | [`sokenotater/`](4-konkurrentanalyse/sokenotater/) | Notatene fra hvert søk, som rapporten er skrevet ut fra |
@@ -33,6 +35,7 @@ Hvert dokument har sin egen mappe, nummerert i den rekkefølgen dokumentene ble 
 | [`arkitektur-memlog.md`](5-arkitektur/arkitektur-memlog.md) | Beslutningslogg for arkitekturen: hva som ble bestemt, alternativene, og hvorfor |
 | [`gjennomganger/`](5-arkitektur/gjennomganger/) | Den kritiske gjennomgangen av arkitekturen: mot PRD og UX, sjekkliste, versjoner og en «motstander» som lette etter hull |
 | [`mine-valg-og-ki-feil.md`](5-arkitektur/mine-valg-og-ki-feil.md) | Kort oversikt over hva jeg bestemte selv i arkitekturen, og hvilke KI-feil som ble funnet |
+| [`technology.md`](5-arkitektur/technology.md) | Lagt inn av faglærer 12. november: oversikten over teknologien i en annen nettside (Docker, database i skyen, hosting og nøkler), som eksempel. Søknadsassistenten bruker et enklere oppsett som bare kjører lokalt, se [arkitekturen](5-arkitektur/arkitektur.md) |
 | **`6-epics-og-stories/`** | |
 | [`epics.md`](6-epics-og-stories/epics.md) | Epics og stories: kravene delt opp i 8 epics og 31 stories med akseptansekriterier, i den rekkefølgen de skal kodes |
 | [`mine-valg-og-ki-feil.md`](6-epics-og-stories/mine-valg-og-ki-feil.md) | Kort oversikt over hva jeg bestemte selv i epics og stories, og hvilke KI-feil som ble funnet |
@@ -76,6 +79,7 @@ Hvert dokument har sin egen mappe, nummerert i den rekkefølgen dokumentene ble 
 | [`spec-retro-4-rettinger-2.md`](8-koding/spec-retro-4-rettinger-2.md) | Planen for runde 2 av rettingene etter retrospektiven for epic 4 (tester gjennom Anthropic-SDK-et og sperre mot nettverk i testene), og kodegjennomgangen: alle funn med vurdering, hva som ble rettet og hvorfor resten ble avvist ([PR #30](https://github.com/IBE160-2026/G68-grande/pull/30)) |
 | [`spec-retro-4-rettinger-3.md`](8-koding/spec-retro-4-rettinger-3.md) | Planen for runde 3 av rettingene etter retrospektiven for epic 4 (småtingene: `med_nokkel` på ett sted, kommentarene om tiden, surrogater i listene og README-radene), og kodegjennomgangen: alle funn med vurdering, hva som ble rettet og hvorfor resten ble avvist ([PR #31](https://github.com/IBE160-2026/G68-grande/pull/31)) |
 | [`spec-retro-4-rettinger-4.md`](8-koding/spec-retro-4-rettinger-4.md) | Planen for runde 4 av rettingene etter retrospektiven for epic 4 (én måling med ekte KI og CV og annonse på nesten 15 000 tegn hver), og gjennomgangen: alle funn med vurdering, hva som ble rettet og hvorfor resten ble avvist. Resultatet står i [`testplan.md`](testplan.md) |
+| [`spec-brev-hilsen-og-regler.md`](8-koding/spec-brev-hilsen-og-regler.md) | Planen for rettingen av brevet 15. november: hilsenen og navnet settes av nettsiden, ikke av KI-en, og brev-prompten fikk to nye regler. Resultatet står under «Hilsen, navn og to nye regler i brevet» i testplanen |
 | [`epic-4-retro-2026-11-14.md`](8-koding/epic-4-retro-2026-11-14.md) | Retrospektiven for epic 4: hva som virket, funn på tvers av storiene (blant annet at samtykket og valget av KI leser innloggingen hver for seg), tre beslutninger, lærdommer om arbeidsmåten og 8 punkter som skal gjøres (godkjent med åpne punkter) |
 | [`epic-5-retro-2026-11-15.md`](8-koding/epic-5-retro-2026-11-15.md) | Retrospektiven for epic 5: hva som virket, funn på tvers av storiene (blant annet at «Du skrev» bare sjekkes etter vasken, og at et langt eget brev trolig ikke får plass i svaret), lærdommer om arbeidsmåten og 7 punkter som skal gjøres (godkjent med åpne punkter) |
 | [`epic-6-retro-2026-11-17.md`](8-koding/epic-6-retro-2026-11-17.md) | Retrospektiven for epic 6: hva som virket, funn på tvers av storiene (blant annet at teksten fra en PDF ikke har noen øvre grense, og at et utsatt punkt falt mellom 6.1 og 6.2), lærdommer om arbeidsmåten og 5 punkter som skal gjøres (godkjent med åpne punkter) |
