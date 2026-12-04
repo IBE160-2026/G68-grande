@@ -33,4 +33,4 @@ Kristine ville gjøre det som gjenstår av prosjektet: story 8.2.2, den andre pr
 
 ### Åpne punkter
 - ~~Flette PR #57 og ordne sprint-status, TO DO og branchen.~~ Gjort.
-- Kristine sletter `C:\prove-3` og `G68-grande-main.zip` i Nedlastinger selv.
+- ~~Kristine sletter `C:\prove-3` og `G68-grande-main.zip` i Nedlastinger selv.~~ Gjort. Alle prøvemappene er borte.
