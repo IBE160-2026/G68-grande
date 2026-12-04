@@ -31,6 +31,12 @@ Kristine ville gjøre det som gjenstår av prosjektet: story 8.2.2, den andre pr
 - **Etter flettingen:** Kristine flettet PR #57 (`a4e7f9d`), og CI på main var grønn. `8-2`, `epic-8` og retro-8-tiltak 52 er satt til done i sprint-status (begge kopiene), og 8.2.2 er krysset av i `todo.md` (`8259c73`). Branchen er slettet lokalt, og Kristine slettet den på GitHub. Alle epicene er nå ferdige.
 - **Spørsmål etterpå:** KI-en forklarte at `git clone` og ZIP er to måter å hente koden på, at nettsiden bare kjører lokalt (Claude Console er for API-nøkkelen og taket på 250 kr, ikke for å legge nettsiden på nett), og at ZIP-veien bare trenger uv. Kristine valgte å legge til en setning i README om Windows 10, der «Åpne i Terminal» ikke finnes: Shift + høyreklikk og «Åpne PowerShell-vindu her» (`7403be8`, rett på main).
 
+- **Sluttsjekk av repoet (Kristine spurte om retro 8 og om alt ligger riktig):**
+  - Ingen ekte nøkler i historikken (bare den falske `sk-ant-hemmelig-testnokkel` i en test), ingen `.env`, `venv` eller database i Git, bare fire filer i roten, ingen åpne PR-er, issues eller brancher, og CI er grønn.
+  - Ingen brutte lenker i Markdown-filene i Git. Word-filene i `my-project/` er git-ignorert og ligger bare på PC-en.
+  - Oversikten i `my-project/README.md` manglet fire dokumenter: `tilbakemelding-prd.md`, `technology.md`, `4-konkurrentanalyse/README.md` og `spec-brev-hilsen-og-regler.md`. Alle har nå en rad.
+  - **Retro 8 er lukket:** ny seksjon «Lukket 4. desember 2026» i retroen (begge kopiene). Alle fire tiltakene er gjort, og dommen er nå «accepted». Tiltak 53 er satt til done i sprint-status, og `issues.md` er oppdatert (`0e66e35`).
+
 ### Åpne punkter
 - ~~Flette PR #57 og ordne sprint-status, TO DO og branchen.~~ Gjort.
 - ~~Kristine sletter `C:\prove-3` og `G68-grande-main.zip` i Nedlastinger selv.~~ Gjort. Alle prøvemappene er borte.
